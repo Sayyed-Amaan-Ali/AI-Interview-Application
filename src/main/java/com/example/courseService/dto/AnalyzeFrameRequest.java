@@ -1,11 +1,13 @@
 package com.example.courseService.dto;
 
-import lombok.Data;
-
-@Data
 public class AnalyzeFrameRequest {
-    private Long sessionId;
-    private Long answerId;
     private String frameBase64;
-    private String timestamp;
+
+    public String getFrameBase64() {
+        return frameBase64;
+    }
+
+    public void setFrameBase64(String frameBase64) {
+        this.frameBase64 = frameBase64;
+    }
 }
